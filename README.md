@@ -86,3 +86,4 @@ src/
 - ✅ Mahsulot qidirish va kategoriya bo'yicha filter
 - ✅ Savatdagi miqdorni o'zgartirish
 - ✅ Vercel deploy tayyor
+# skinbox
